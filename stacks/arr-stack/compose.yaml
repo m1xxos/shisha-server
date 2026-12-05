@@ -143,7 +143,7 @@ services:
     - "traefik.docker.network=traefik_proxy"
 
   cleanuparr:
-    image: ghcr.io/cleanuparr/cleanuparr:2.11.2
+    image: ghcr.io/cleanuparr/cleanuparr:2.11.3
     container_name: cleanuparr
     restart: unless-stopped
     expose:
